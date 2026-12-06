@@ -102,20 +102,3 @@ docker compose run --rm bench -quotes 100000 -passes 5
 To reproduce the schedule fuzz check, run `go test ./tests -fuzz FuzzScheduleAndYield -fuzztime 12s`. On hosts with a supported C compiler, `go test -race ./...` checks concurrent paths.
 
 The benchmark holds the 64 synthetic instruments and yield series fixed across modes. It measures recompiling terms for every quote and repricing the same immutable prepared schedules. It checks equal dirty-price checksums, reports per-quote latency percentiles and records the median throughput across repeats. See [SUBMISSION.md](SUBMISSION.md) for measured results and the AI audit. The same benchmark runs natively with `go run ./src/cmd/bondbench`.
-
-## GitHub submission
-
-1. Confirm the candidate name in [SUBMISSION.md](SUBMISSION.md). Fill in the institution, college roll number and exact GitHub repository URL. Create an empty GitHub repository that the evaluator can access.
-2. Commit the candidate and repository fields. Record that commit’s exact SHA with `git rev-parse HEAD`. This target contains the evaluation code and completed candidate metadata. Write that SHA into the report’s **Target Commit Hash** field and commit that one-line metadata update. Git derives each commit ID from its contents.
-3. Push `main` to your GitHub repository. Send the coordinator your full name and college roll number, **Problem 1 · High-Precision Bond Pricing Engine**, the repository URL and the recorded evaluation SHA before the stated Sunday 5:00 PM IST cutoff.
-
-```sh
-git add SUBMISSION.md
-git commit -m "Add candidate and repository details"
-git rev-parse HEAD
-# Put the printed SHA in SUBMISSION.md and commit that field.
-git add SUBMISSION.md
-git commit -m "Record frozen evaluation commit"
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
