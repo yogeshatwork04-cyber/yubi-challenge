@@ -1,0 +1,16 @@
+services:
+  demo:
+    build:
+      context: .
+      target: app
+    image: yubi-bond-pricing:local
+    network_mode: none
+    read_only: true
+  bench:
+    profiles: [benchmark]
+    build:
+      context: .
+      target: benchmark
+    image: yubi-bond-bench:local
+    network_mode: none
+    read_only: true

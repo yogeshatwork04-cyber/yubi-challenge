@@ -1,0 +1,70 @@
+{
+  "host_cpu": "Intel Core i5-1240P",
+  "container_engine": "Docker Desktop, Engine 29.10.1",
+  "reports": [
+    {
+      "go": "go1.26.11",
+      "os": "linux",
+      "architecture": "amd64",
+      "logical_cpus": 16,
+      "pricing_workers": 1,
+      "instruments": 64,
+      "quotes_per_pass": 10000,
+      "passes": 5,
+      "results": [
+        {
+          "mode": "compile_schedule_and_price",
+          "median_quotes_per_second": 33166.59271069269,
+          "min_quotes_per_second": 25056.383565605218,
+          "max_quotes_per_second": 38450.90190685444,
+          "p50_microseconds": 14.216,
+          "p95_microseconds": 101.859,
+          "p99_microseconds": 167.039,
+          "dirty_price_checksum": 5343945.341691779
+        },
+        {
+          "mode": "reprice_prepared_schedule",
+          "median_quotes_per_second": 461964.9902603921,
+          "min_quotes_per_second": 387731.65851867973,
+          "max_quotes_per_second": 474533.56316575577,
+          "p50_microseconds": 1.103,
+          "p95_microseconds": 7.622,
+          "p99_microseconds": 8.114,
+          "dirty_price_checksum": 5343945.341691779
+        }
+      ]
+    },
+    {
+      "go": "go1.26.11",
+      "os": "linux",
+      "architecture": "amd64",
+      "logical_cpus": 16,
+      "pricing_workers": 1,
+      "instruments": 64,
+      "quotes_per_pass": 100000,
+      "passes": 5,
+      "results": [
+        {
+          "mode": "compile_schedule_and_price",
+          "median_quotes_per_second": 36942.15460192326,
+          "min_quotes_per_second": 29369.976550399828,
+          "max_quotes_per_second": 41359.506568778044,
+          "p50_microseconds": 12.447,
+          "p95_microseconds": 85.032,
+          "p99_microseconds": 140.081,
+          "dirty_price_checksum": 52985378.12658256
+        },
+        {
+          "mode": "reprice_prepared_schedule",
+          "median_quotes_per_second": 453377.84790485277,
+          "min_quotes_per_second": 387066.22243231145,
+          "max_quotes_per_second": 523242.56283558457,
+          "p50_microseconds": 1.061,
+          "p95_microseconds": 6.754,
+          "p99_microseconds": 8.62,
+          "dirty_price_checksum": 52985378.12658256
+        }
+      ]
+    }
+  ]
+}

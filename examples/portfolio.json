@@ -1,0 +1,96 @@
+{
+  "holidays": ["2025-12-25", "2026-10-30"],
+  "requests": [
+    {
+      "id": "REGULAR-YIELD",
+      "terms": {
+        "issue_date": "2025-06-30",
+        "maturity_date": "2030-06-30",
+        "coupon_rate": 0.0725,
+        "payments_per_year": 2,
+        "day_count": "ACT/ACT-ICMA",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "end_of_month": true
+      },
+      "face_value": 1000000,
+      "trade_date": "2026-10-29",
+      "settlement_lag_business_days": 2,
+      "yield": 0.0775,
+      "demand": {
+        "reference_price": 98.5,
+        "reference_quantity": 250000,
+        "elasticity": 2.4,
+        "relative_price_move_bp": [-100, 0, 100],
+        "target_quantity": 275000
+      }
+    },
+    {
+      "id": "ODD-STEP-AMORT",
+      "terms": {
+        "issue_date": "2024-12-12",
+        "maturity_date": "2030-03-17",
+        "coupon_rate": 0.0575,
+        "payments_per_year": 2,
+        "day_count": "ACT/ACT-ICMA",
+        "business_day_convention": "FOLLOWING",
+        "end_of_month": true,
+        "first_coupon_date": "2025-12-31",
+        "penultimate_coupon_date": "2029-12-31",
+        "ex_coupon_business_days": 3,
+        "rate_steps": [
+          {"effective_date": "2026-06-30", "coupon_rate": 0.0665},
+          {"effective_date": "2028-06-30", "coupon_rate": 0.0725}
+        ],
+        "amortizations": [
+          {"coupon_date": "2026-12-31", "principal_ppb": 200000000},
+          {"coupon_date": "2028-06-30", "principal_ppb": 300000000}
+        ]
+      },
+      "face_value": 250000,
+      "settlement_date": "2025-12-29",
+      "zero_curve": [
+        {"date": "2026-06-29", "rate": 0.044},
+        {"date": "2027-12-29", "rate": 0.049},
+        {"date": "2029-12-29", "rate": 0.054},
+        {"date": "2031-01-10", "rate": 0.056}
+      ],
+      "demand": {
+        "reference_price": 100,
+        "observations": [
+          {"price": 95, "quantity": 123500},
+          {"price": 98, "quantity": 109800},
+          {"price": 101, "quantity": 97500},
+          {"price": 103, "quantity": 90600},
+          {"price": 106, "quantity": 80600}
+        ],
+        "relative_price_move_bp": [-50, 50]
+      }
+    },
+    {
+      "id": "INVERSE-QUOTED",
+      "terms": {
+        "issue_date": "2023-03-15",
+        "maturity_date": "2031-03-15",
+        "coupon_rate": 0.085,
+        "payments_per_year": 2,
+        "day_count": "30E/360"
+      },
+      "face_value": 100000,
+      "settlement_date": "2026-12-07",
+      "target_clean_price": 101.375
+    },
+    {
+      "id": "NEGATIVE-YIELD-STRIP",
+      "terms": {
+        "issue_date": "2025-03-01",
+        "maturity_date": "2028-03-01",
+        "coupon_rate": 0,
+        "payments_per_year": 1,
+        "day_count": "ACT/365F"
+      },
+      "face_value": 50000,
+      "settlement_date": "2026-03-01",
+      "yield": -0.004
+    }
+  ]
+}
