@@ -3,7 +3,7 @@
 | Field | Value |
 | --- | --- |
 | Submission Header | Problem 1 · High-Precision Bond Pricing Engine |
-| Candidate Name | Yogesh Vashisth |
+| Candidate Name | YOGESH |
 | Institution & Roll Identifier | VIT Bhopal University, Bhopal · 23BAI10056 |
 | GitHub Repository Link | <https://github.com/yogeshatwork04-cyber/yubi-challenge> |
 | Target Commit Hash | `c13b2e6499f0418747a02c9f4f4e84764469d303` |
