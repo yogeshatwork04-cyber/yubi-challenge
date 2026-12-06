@@ -6,7 +6,7 @@
 | Candidate Name | Yogesh Vashisth |
 | Institution & Roll Identifier | VIT Bhopal University, Bhopal · 23BAI10056 |
 | GitHub Repository Link | <https://github.com/yogeshatwork04-cyber/yubi-challenge> |
-| Target Commit Hash | `0dec1cd1fbe4bebf4452b3cf542cd95e0b44356d` |
+| Target Commit Hash | `ec01bdb17eed164b68d848ea66621f992f9f7218` |
 
 ## 1. Problem Definition
 
