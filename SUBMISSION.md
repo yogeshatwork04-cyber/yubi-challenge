@@ -5,7 +5,7 @@
 | Submission Header | Problem 1 · High-Precision Bond Pricing Engine |
 | Candidate Name | Yogesh Vashisth |
 | Institution & Roll Identifier | [Institution] · [College roll number] |
-| GitHub Repository Link | [Repository URL] |
+| GitHub Repository Link | <https://github.com/yogeshatwork04-cyber/yubi-challenge> |
 | Target Commit Hash | `8d010fe81b76183b49d0ab35869545f2a0900238` |
 
 ## 1. Problem Definition
