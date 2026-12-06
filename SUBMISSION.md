@@ -6,7 +6,7 @@
 | Candidate Name | Yogesh Vashisth |
 | Institution & Roll Identifier | [Institution] · [College roll number] |
 | GitHub Repository Link | [Repository URL] |
-| Target Commit Hash | `PENDING_TARGET_SHA` |
+| Target Commit Hash | `8d010fe81b76183b49d0ab35869545f2a0900238` |
 
 ## 1. Problem Definition
 
